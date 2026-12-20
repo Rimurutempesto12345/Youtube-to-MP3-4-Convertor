@@ -32,6 +32,6 @@
   "size_limit": "discord25",
   "auto_discord": false,
   "discord_limit": "discord",
-  "outdir": "C:\\Users\\mills\\Downloads\\VIDEOS TESTS",
+  "outdir": "",
   "history_max": 25
 }
