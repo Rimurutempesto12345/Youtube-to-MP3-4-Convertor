@@ -1,0 +1,37 @@
+{
+  "theme": {
+    "primary": "#FBBF24",
+    "primary_sub": "#FB923C",
+    "secondary": "#F472B6",
+    "secondary_sub": "#FB7185"
+  },
+  "look": {
+    "surface": "midnight",
+    "grad_dir": "diag",
+    "flat_buttons": false,
+    "top_bar": true
+  },
+  "format": "mp4",
+  "quality": {
+    "mp3": "320",
+    "m4a": "192",
+    "ogg": "192",
+    "mp4": "best",
+    "webm": "1080"
+  },
+  "embed": true,
+  "playlist": false,
+  "normalize": false,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "speed": 1.0,
+  "subs_save": false,
+  "subs_burn": false,
+  "subs_lang": "en",
+  "subs_format": "srt",
+  "size_limit": "discord25",
+  "auto_discord": false,
+  "discord_limit": "discord",
+  "outdir": "C:\\Users\\mills\\Downloads\\VIDEOS TESTS",
+  "history_max": 25
+}
